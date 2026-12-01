@@ -1,33 +1,54 @@
-Hi there 👋, 
-I’m Eya Aouichi
-I’m a Full-Stack Developer and AI & Data Enthusiast with experience in building MERN stack applications, AI-powered ETL pipelines, intelligent web scraping, and data analytics. I am also expanding my skills in DevOps and Cloud Computing (AWS, Docker, CI/CD, cloud networking) to deliver scalable and automated solutions.
+# Hi there 👋, I'm Eya Aouichi
 
-🚀 Let’s build something impactful together.
+💻 **Full-Stack Developer | Data & Automation Enthusiast**
 
-🔭 I’m currently working on
-Developing a MERN-based web platform with AI-powered ETL automation
+I'm a Software Engineering graduate with experience in designing and developing web applications, automating data workflows, and building practical digital solutions.
 
-Exploring Cloud & DevOps projects for continuous integration and deployment
+My experience includes MERN stack development, intelligent web scraping, ETL automation, database management, and data processing. I'm particularly interested in combining software engineering, data, and automation to solve real-world problems.
 
-🌱 I’m currently learning
-Advanced DevOps practices, CI/CD pipelines, and cloud networking
+### 🚀 What I'm currently working on
+- Developing full-stack web platforms and digital solutions.
+- Building data-driven applications and automation workflows.
+- Exploring industrial monitoring platforms and real-time data visualization.
+- Improving application architecture, performance, and user experience.
 
-Scaling AI & Data applications efficiently in production
+### 🌱 Currently learning
+- Cloud Computing & AWS
+- Docker & CI/CD pipelines
+- DevOps practices and deployment automation
+- Data Engineering and scalable architectures
 
-👯 I’m looking to collaborate on
-Open-source projects in Full-Stack Development, AI, Data Engineering, and DevOps
+### 🛠️ Tech Stack
 
-🤔 I’m looking for help with
-Best practices for cloud architecture and scalable deployment
+**Frontend:** HTML, CSS, JavaScript, React.js, Next.js, Tailwind CSS
 
-Optimizing ETL pipelines and data processing workflows
+**Backend:** Node.js, Express.js, Python, PHP
 
-💬 Ask me about
-Python, JavaScript, MongoDB, Express.js, React/Next.js
+**Databases:** MongoDB, MySQL, SQL, PL/SQL
 
-AI-driven data automation and web scraping
+**Data & Automation:** Python, Pandas, Selenium, ETL Pipelines, Web Scraping
 
-📫 How to reach me
+**Tools & Technologies:** Git, GitHub, Docker, Linux, AWS
+
+### 👯 Open to collaborating on
+- Full-Stack Web Development
+- Data Engineering & Automation
+- AI-driven applications
+- Open-source projects
+- Cloud & DevOps projects
+
+### 💬 Feel free to ask me about
+JavaScript, React, Next.js, Node.js, Python, SQL, MongoDB, and data automation.
+
+### 📫 Let's connect!
+
+- **LinkedIn:** [Eya Aouichi](https://www.linkedin.com/in/eya-aouichi-658096267/)
+- **Email:** [eyaaouichi20@gmail.com](mailto:eyaaouichi20@gmail.com)
+- **GitHub:** [eyaaouichi](https://github.com/eyaaouichi)
+
+⚡ **Fun fact:** I enjoy combining technology and creativity, from software development to digital illustration and animation.
+
+🚀 *Building, learning, and turning ideas into impactful digital solutions.*
 
 LinkedIn : eya aouichi
 
